@@ -34,34 +34,6 @@ passions: [python, maps, photography]
 
 ---
 
-<!-- ========== Tech Stack ========== -->
-## 🔧 Tech Stack
-
-<details open>
-<summary><b>Languages</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-</details>
-
-<details open>
-<summary><b>Backend & Frameworks</b></summary>
-<br>
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-</details>
-
----
-
 <!-- ========== Recent Activity (GitHub Actions) ========== -->
 ## 📅 Recent Activity
 
@@ -89,20 +61,6 @@ JavaScript   0 secs          ░░░░░░░░░░░░░░░░░
 <!--END_SECTION:waka-->
 
 > Powered by [WakaTime](https://wakatime.com/) — track your coding time automatically in your editor.
-
----
-
-<!-- ========== Currently ========== -->
-<details>
-<summary><b>🎬 What I'm Up To</b></summary>
-<br>
-
-- 🚧 **Working on:** scalable geospatial data services
-- 📚 **Learning:** spatial indexing, vector tiles & real-time map rendering
-- 🤝 **Open to:** collaborating on open-source mapping / GIS projects
-- 🎯 **2026 Goal:** ship a production-grade web mapping platform
-
-</details>
 
 ---
 
