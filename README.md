@@ -25,10 +25,6 @@ location: China
 passions: [python, maps, photography]
 ```
 
-- 🔭 I'm currently working on **geospatial backends & data pipelines**
-- 🌱 I'm currently learning **advanced GIS & spatial analytics**
-- 💬 Ask me about **Python, PostGIS, backend architecture, and map rendering**
-- 👯 I'm looking to collaborate on **open-source GIS / mapping tools**
 - 📫 How to reach me: **zhoushouyu@dezhipu.com**
 - ⚡ Fun fact: *A good map is worth a thousand words — and a good photo too.*
 
