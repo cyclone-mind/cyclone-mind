@@ -34,7 +34,7 @@ passions: [python, maps, photography]
 ## 📅 Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2772](https://github.com/mengxi-ream/read-frog/issues/2772) in [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog)
+1. 🎉 Merged PR [#1](https://github.com/cyclone-mind/cyclone-mind/pull/1) in [cyclone-mind/cyclone-mind](https://github.com/cyclone-mind/cyclone-mind)
 <!--END_SECTION:activity-->
 
 ---
