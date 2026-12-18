@@ -45,13 +45,12 @@ passions: [python, maps, photography]
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 1 hr 54 mins
+Total Time: 2 hrs 25 mins
 
-Other        3 hrs 33 mins   ████████████████▒░░░░░░░░   65.09 %
-Markdown     1 hr 7 mins     █████▒░░░░░░░░░░░░░░░░░░░   20.69 %
-JSON         45 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.71 %
-Text         1 min           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 %
-JavaScript   0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 %
+Other        2 hrs 7 mins    ███████████▓░░░░░░░░░░░░░   46.70 %
+JavaScript   1 hr 23 mins    ███████▓░░░░░░░░░░░░░░░░░   30.62 %
+Markdown     36 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.25 %
+JSON         25 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.43 %
 ```
 
 <!--END_SECTION:waka-->
