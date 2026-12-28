@@ -47,8 +47,8 @@ passions: [python, maps, photography]
 ```txt
 Total Time: 0 secs
 
-Other      18 mins         ████████████████████████▒   97.24 %
-Markdown   0 secs          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
+Other      14 mins         ████████████████████████░   96.45 %
+Markdown   0 secs          █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 %
 ```
 
 <!--END_SECTION:waka-->
